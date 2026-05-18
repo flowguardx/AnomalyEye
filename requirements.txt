@@ -1,0 +1,21 @@
+# Core (CPU; no GPU wheels on PyPI for these)
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+scipy>=1.10.0
+
+# PyTorch with CUDA (NVIDIA GPU). Requires a recent NVIDIA driver (CUDA 12.x runtime).
+# Install: pip install -r requirements.txt
+# If you need CPU-only PyTorch, remove the two lines below and use: pip install torch
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch>=2.1.0
+
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+pyyaml>=6.0
+tqdm>=4.65.0
+joblib>=1.3.0
+imbalanced-learn>=0.12.0
+
+pytest>=7.4.0

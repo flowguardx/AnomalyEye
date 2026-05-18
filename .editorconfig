@@ -1,0 +1,6 @@
+root = true
+
+# Keep shell scripts LF-only (WSL/bash breaks on CRLF: "set: pipefail: invalid option name")
+[*.{sh,bash}]
+end_of_line = lf
+insert_final_newline = true

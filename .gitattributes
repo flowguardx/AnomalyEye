@@ -1,0 +1,2 @@
+# Force LF for shell scripts so WSL/bash are not broken by CRLF on Windows checkouts
+*.sh text eol=lf
